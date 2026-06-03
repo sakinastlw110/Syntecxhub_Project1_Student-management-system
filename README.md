@@ -8,7 +8,7 @@ This application demonstrates the practical implementation of Object-Oriented Pr
 
 ## 📌 Internship Information
 
-**Organization:** Syntec
+**Organization:** Syntec hub
 **Project Title:** Student Management System
 **Domain:** Python Programming & Software Development
 
@@ -75,29 +75,8 @@ py main.py
 
 ---
 
-## 📸 Application Screenshots
 
-### Main Menu
 
-*Add screenshot here*
-
-### Add Student
-
-*Add screenshot here*
-
-### List Students
-
-*Add screenshot here*
-
-### Search Student
-
-*Add screenshot here*
-
-### JSON Data Storage
-
-*Add screenshot here*
-
----
 
 ## 🎯 Learning Outcomes
 
